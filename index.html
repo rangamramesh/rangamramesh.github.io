@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ramesh Rangam · Senior Android &amp; Android Automotive Engineer</title>
-<meta name="description" content="Ramesh Rangam, Senior Android and Android Automotive (AAOS/AOSP) engineer with 10+ years of experience. Freelance projects in Berlin, remote or on-site across Germany.">
+<title>Ramesh Rangam · Senior Android Engineer · Android Automotive &amp; On-Device AI</title>
+<meta name="description" content="Ramesh Rangam, Senior Android engineer with 10+ years of experience in Android Automotive (AAOS/AOSP) and on-device AI. Berlin, open to full-time roles and freelance projects across Germany or remote.">
 <meta name="author" content="Ramesh Rangam">
 <link rel="canonical" href="https://rangamramesh.github.io/">
 <meta name="theme-color" content="#0b1220">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rangamramesh.github.io/">
-<meta property="og:title" content="Ramesh Rangam · Senior Android & Android Automotive Engineer">
-<meta property="og:description" content="10+ years of Android across automotive, healthcare and consumer apps. Available for freelance projects in Germany.">
+<meta property="og:title" content="Ramesh Rangam · Senior Android Engineer · Android Automotive & On-Device AI">
+<meta property="og:description" content="10+ years of Android across automotive, healthcare and consumer apps, now building on-device AI. Open to full-time roles and freelance projects in Germany.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%2338d9f5' text-anchor='middle'%3ERR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -129,6 +129,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 
 /* Projects */
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.project-link{display:inline-block;margin-top:14px;font-size:14px;font-weight:600}
 .project-client{font-size:14px;color:var(--accent-2);font-weight:500;margin-bottom:10px}
 .wide{grid-column:1/-1}
 .app-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
@@ -192,6 +193,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <a href="#services">Services</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
+      <a href="#open-source">Open source</a>
       <a href="#projects">Projects</a>
       <a href="#recommendations">Recommendations</a>
       <a href="#contact">Contact</a>
@@ -203,18 +205,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="hero" id="top">
   <div class="wrap">
-    <div class="badge">Available for freelance projects · Berlin / remote</div>
+    <div class="badge">Open to full-time roles &amp; freelance projects · Berlin / remote</div>
     <h1>Ramesh Rangam</h1>
-    <p class="role">Senior Android &amp; Android Automotive Engineer</p>
+    <p class="role">Senior Android Engineer · Android Automotive &amp; On-Device AI</p>
     <p class="lead">
       10+ years building Android for <strong>automotive</strong>, <strong>healthcare</strong> and <strong>consumer</strong> products.
       I specialise in Android Automotive OS: SystemUI, Launcher, Vehicle HAL and AIDL, from the framework layer to the screen
-      the driver sees.
+      the driver sees. I also build <strong>on-device AI</strong> for Android: Gemma models on LiteRT-LM, per-device
+      model selection and AI agents that operate apps.
     </p>
     <div class="cta-row">
       <a href="#contact" class="btn btn-primary js-email">Contact me</a>
       <a href="#projects" class="btn btn-secondary">View projects</a>
       <a href="https://www.linkedin.com/in/ramesh-rangam-3a5754107" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+      <a href="https://github.com/rangamramesh" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
     </div>
 
     <div class="facts">
@@ -254,6 +258,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <h3>Quality &amp; delivery</h3>
         <p>Test strategy, SonarQube quality gates, CI/CD automation, code reviews and mentoring of engineers.</p>
       </div>
+      <div class="card">
+        <div class="num">05</div>
+        <h3>On-device AI for Android</h3>
+        <p>Running LLMs such as Gemma on the phone with LiteRT-LM: model and backend choice per device, benchmarking, privacy-first design and cloud fallback.</p>
+      </div>
+      <div class="card">
+        <div class="num">06</div>
+        <h3>AI agents &amp; LLM integration</h3>
+        <p>Android AppFunctions that let agents like Gemini operate an app, agentic RAG with LangGraph, and AI-assisted development workflows.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -267,14 +281,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="timeline">
 
       <article class="card">
-        <div class="job-top"><h3>IAV GmbH</h3><span class="job-period">2023 – present</span></div>
+        <div class="job-top"><h3>IAV GmbH</h3><span class="job-period">2023 – 2026</span></div>
         <p class="job-role">Senior Android Engineer · Automotive HMI</p>
         <p class="job-meta">Berlin, Germany · Clients: CARIAD, Volkswagen, ŠKODA, SEAT, Ford</p>
         <ul>
-          <li>Develop SystemUI and Launcher for the One Infotainment OS, an AOSP-based platform used across multiple Volkswagen Group brands.</li>
+          <li>Developed SystemUI and Launcher for the One Infotainment OS, an AOSP-based platform used across multiple Volkswagen Group brands.</li>
           <li>Integrated the Vehicle HAL for hardware communication and the RSI DataTool for real vehicle simulation.</li>
           <li>Raised unit test coverage from 60% to 85% with SonarQube quality gates.</li>
-          <li>Contribute to architecture decisions and sprint planning; mentor junior engineers.</li>
+          <li>Contributed to architecture decisions and sprint planning; mentored junior engineers.</li>
         </ul>
         <div class="tags"><span class="tag">AOSP</span><span class="tag">AAOS</span><span class="tag">Kotlin</span><span class="tag">SystemUI</span><span class="tag">VHAL</span><span class="tag">SonarQube</span><span class="tag">CI/CD</span></div>
       </article>
@@ -368,7 +382,54 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="section" id="projects">
+<section class="section" id="open-source">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Open source</p>
+      <h2>Recent projects on GitHub</h2>
+      <p>Personal projects I build in the open, focused on on-device AI, AI agents and automotive.</p>
+    </div>
+    <div class="projects">
+      <article class="card">
+        <p class="project-client">On-device AI · Android library</p>
+        <h3>Gemma Router</h3>
+        <p>Picks the right on-device Gemma model and GPU or CPU backend for each phone from real benchmarks, and falls back to Gemini only when the phone can't answer (low memory, overheating, timeout). A privacy mode never uses the cloud.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">LiteRT-LM</span><span class="tag">Gemma</span><span class="tag">Firebase AI Logic</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/On-Device" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">Agentic AI · RAG</p>
+        <h3>LexAgent</h3>
+        <p>Self-correcting agentic RAG for EU AI Act, GDPR and DSA questions. Plans sub-questions, runs hybrid search, grades its own evidence, re-queries when evidence is thin and verifies every claim before answering with article-level citations.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Qdrant</span><span class="tag">BM25</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/LexAgent" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">AI agents · Android</p>
+        <h3>Fahrtenbuch Voice</h3>
+        <p>A German vehicle logbook that exposes its features as Android AppFunctions, so an AI agent like Gemini can log trips by voice and export a tax-office CSV.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">AppFunctions</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/auto-appfunctions" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">Automotive · Computer vision</p>
+        <h3>Driver Fatigue Detection</h3>
+        <p>Real-time, offline drowsiness detection from the front camera: eye closure, yawning and head-drop alerts with visual, sound and haptic warnings.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">ML Kit</span><span class="tag">CameraX</span><span class="tag">Compose</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/driver_fatigue" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">Backend · Event-driven</p>
+        <h3>Vehicle Telemetry Platform</h3>
+        <p>Event-driven EV fleet backend of three microservices: validated ingestion API, idempotent Kafka processing with a dead-letter topic, and a PostgreSQL query API.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">PostgreSQL</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/vehicle-telemetry-platform" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="projects">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Projects</p>
@@ -419,7 +480,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="section alt" id="recommendations">
+<section class="section" id="recommendations">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Recommendations</p>
@@ -447,7 +508,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="section" id="contact">
+<section class="section alt" id="contact">
   <div class="wrap contact">
     <div>
       <div class="section-head" style="margin-bottom:0">
