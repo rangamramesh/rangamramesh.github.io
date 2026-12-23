@@ -41,8 +41,8 @@
   --line:rgba(148,173,214,.16);
   --line-strong:rgba(56,217,245,.4);
   --ink:#e8eefa;
-  --ink-dim:#a3b2cc;
-  --ink-faint:#6d7e9c;
+  --ink-dim:#b4c1d9;
+  --ink-faint:#8394b3;
   --accent:#38d9f5;
   --accent-2:#3ddc84;
   --font-head:'Space Grotesk',system-ui,sans-serif;
@@ -172,6 +172,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .topbar .wrap{height:auto;flex-direction:column;align-items:flex-start;gap:4px;padding-top:12px;padding-bottom:8px}
   .nav{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -12px;padding:0 0 2px}
   .nav a{padding:6px 12px}
+  .nav .nav-extra,.badge-extra{display:none}
   .hero .lead{font-size:16px}
   .card{padding:22px}
 }
@@ -190,12 +191,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <a class="brand" href="#top">Ramesh Rangam</a>
     <nav class="nav" aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
       <a href="#open-source">Open source</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#recommendations">Recommendations</a>
+      <a href="#services" class="nav-extra">Services</a>
+      <a href="#skills" class="nav-extra">Skills</a>
+      <a href="#recommendations">References</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -205,7 +206,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="hero" id="top">
   <div class="wrap">
-    <div class="badge">Available immediately · Open to full-time roles &amp; freelance projects · Berlin / remote</div>
+    <div class="badge">Available immediately<span class="badge-extra"> · Open to full-time roles &amp; freelance projects</span> · Berlin / remote</div>
     <h1>Ramesh Rangam</h1>
     <p class="role">Senior Android Engineer · Android Automotive &amp; On-Device AI</p>
     <p class="lead">
@@ -226,6 +227,53 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="fact"><div class="fact-num">20+</div><div class="fact-label">Apps delivered</div></div>
       <div class="fact"><div class="fact-num">5</div><div class="fact-label">Companies, India &amp; Germany</div></div>
       <div class="fact"><div class="fact-num">50K+</div><div class="fact-label">Active users (Genfare suite)</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="open-source">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Open source</p>
+      <h2>Recent projects on GitHub</h2>
+      <p>Personal projects I build in the open, focused on on-device AI, AI agents and automotive.</p>
+    </div>
+    <div class="projects">
+      <article class="card">
+        <p class="project-client">On-device AI · Android library</p>
+        <h3>Gemma Router</h3>
+        <p>Picks the right on-device Gemma model and GPU or CPU backend for each phone from real benchmarks, and falls back to Gemini only when the phone can't answer (low memory, overheating, timeout). A privacy mode never uses the cloud.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">LiteRT-LM</span><span class="tag">Gemma</span><span class="tag">Firebase AI Logic</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/On-Device" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">Agentic AI · RAG</p>
+        <h3>LexAgent</h3>
+        <p>Self-correcting agentic RAG for EU AI Act, GDPR and DSA questions. Plans sub-questions, runs hybrid search, grades its own evidence, re-queries when evidence is thin and verifies every claim before answering with article-level citations.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Qdrant</span><span class="tag">BM25</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/LexAgent" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">AI agents · Android</p>
+        <h3>Fahrtenbuch Voice</h3>
+        <p>A German vehicle logbook that exposes its features as Android AppFunctions, so an AI agent like Gemini can log trips by voice and export a tax-office CSV.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">AppFunctions</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/auto-appfunctions" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">Automotive · Computer vision</p>
+        <h3>Driver Fatigue Detection</h3>
+        <p>Real-time, offline drowsiness detection from the front camera: eye closure, yawning and head-drop alerts with visual, sound and haptic warnings.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">ML Kit</span><span class="tag">CameraX</span><span class="tag">Compose</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/driver_fatigue" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <p class="project-client">Backend · Event-driven</p>
+        <h3>Vehicle Telemetry Platform</h3>
+        <p>Event-driven EV fleet backend of three microservices: validated ingestion API, idempotent Kafka processing with a dead-letter topic, and a PostgreSQL query API.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">PostgreSQL</span></div>
+        <a class="project-link" href="https://github.com/rangamramesh/vehicle-telemetry-platform" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </article>
     </div>
   </div>
 </section>
@@ -282,7 +330,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
       <article class="card">
         <div class="job-top"><h3>IAV GmbH</h3><span class="job-period">Feb 2023 – Nov 2026</span></div>
-        <p class="job-role">Senior Android Engineer · Automotive HMI</p>
+        <p class="job-role">Senior Software Developer · Android Automotive HMI</p>
         <p class="job-meta">Berlin, Germany · Clients: CARIAD, Volkswagen, ŠKODA, SEAT, Ford</p>
         <ul>
           <li>Developed SystemUI and Launcher for the One Infotainment OS, an AOSP-based platform used across multiple Volkswagen Group brands.</li>
@@ -294,7 +342,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </article>
 
       <article class="card">
-        <div class="job-top"><h3>Persistent Systems</h3><span class="job-period">2021 – 2023</span></div>
+        <div class="job-top"><h3>Persistent Systems</h3><span class="job-period">Feb 2021 – Jan 2023</span></div>
         <p class="job-role">Android Engineer · Health Innovation Platform</p>
         <p class="job-meta">Pune, India · Client: Wellforce Healthcare</p>
         <ul>
@@ -318,7 +366,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </article>
 
       <article class="card">
-        <div class="job-top"><h3>OmniWyse Technologies</h3><span class="job-period">2017 – 2020</span></div>
+        <div class="job-top"><h3>OmniWyse Technologies</h3><span class="job-period">Apr 2017 – Apr 2020</span></div>
         <p class="job-role">Android Developer · Transit &amp; Mobile Apps</p>
         <p class="job-meta">Hyderabad, India · Client: SPX Corporation, USA</p>
         <ul>
@@ -330,7 +378,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </article>
 
       <article class="card">
-        <div class="job-top"><h3>Akranta Info Solutions</h3><span class="job-period">2016 – 2017</span></div>
+        <div class="job-top"><h3>Akranta Info Solutions</h3><span class="job-period">Jun 2016 – Mar 2017</span></div>
         <p class="job-role">Junior Software Engineer</p>
         <p class="job-meta">Hyderabad, India</p>
         <ul>
@@ -352,84 +400,37 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="skills">
       <div class="card">
         <h3>Android Automotive</h3>
-        <div class="tags"><span class="tag">AAOS</span><span class="tag">AOSP build system</span><span class="tag">SystemUI</span><span class="tag">Launcher</span><span class="tag">CarService</span><span class="tag">CarPropertyManager</span><span class="tag">Car App Library</span><span class="tag">Multi-display</span><span class="tag">OEM overlays</span><span class="tag">RSI DataTool</span></div>
+        <div class="tags"><span class="tag">AAOS</span><span class="tag">AOSP</span><span class="tag">SystemUI</span><span class="tag">Launcher</span><span class="tag">CarService</span><span class="tag">CarPropertyManager</span><span class="tag">Multi-display</span></div>
       </div>
       <div class="card">
         <h3>Platform &amp; IPC</h3>
-        <div class="tags"><span class="tag">AIDL</span><span class="tag">HIDL</span><span class="tag">Binder IPC</span><span class="tag">Vehicle HAL</span><span class="tag">WindowManager</span><span class="tag">SurfaceFlinger</span></div>
+        <div class="tags"><span class="tag">AIDL</span><span class="tag">Binder IPC</span><span class="tag">Vehicle HAL</span></div>
       </div>
       <div class="card">
         <h3>Languages &amp; architecture</h3>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Java</span><span class="tag">Jetpack Compose</span><span class="tag">Jetpack</span><span class="tag">MVVM</span><span class="tag">Clean Architecture</span><span class="tag">MVP</span></div>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Java</span><span class="tag">Jetpack Compose</span><span class="tag">Coroutines &amp; Flow</span><span class="tag">MVVM</span><span class="tag">Clean Architecture</span></div>
       </div>
       <div class="card">
         <h3>Data &amp; integrations</h3>
-        <div class="tags"><span class="tag">Room</span><span class="tag">SQLite</span><span class="tag">Realm</span><span class="tag">Firebase</span><span class="tag">REST</span><span class="tag">BLE</span><span class="tag">Google Maps</span><span class="tag">FCM</span><span class="tag">AWS</span></div>
+        <div class="tags"><span class="tag">Room</span><span class="tag">Firebase</span><span class="tag">REST</span><span class="tag">BLE</span><span class="tag">AWS</span></div>
       </div>
       <div class="card">
         <h3>Testing &amp; quality</h3>
-        <div class="tags"><span class="tag">JUnit</span><span class="tag">Mockito</span><span class="tag">Espresso</span><span class="tag">Robolectric</span><span class="tag">SonarQube</span><span class="tag">Crashlytics</span></div>
+        <div class="tags"><span class="tag">JUnit</span><span class="tag">Mockito</span><span class="tag">Robolectric</span><span class="tag">SonarQube</span></div>
       </div>
       <div class="card">
         <h3>CI/CD &amp; tools</h3>
-        <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Bitrise</span><span class="tag">Azure DevOps</span><span class="tag">Gerrit</span><span class="tag">Jenkins</span><span class="tag">Git</span></div>
+        <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Azure DevOps</span><span class="tag">Jenkins</span><span class="tag">Gerrit</span></div>
       </div>
       <div class="card wide">
-        <h3>AI &amp; LLM</h3>
-        <div class="tags"><span class="tag">RAG (retrieval-augmented generation)</span><span class="tag">Agentic AI</span><span class="tag">LLM integration</span><span class="tag">AI-assisted development</span><span class="tag">IBM certified</span></div>
+        <h3>On-device AI &amp; agents</h3>
+        <div class="tags"><span class="tag">LiteRT-LM</span><span class="tag">Gemma</span><span class="tag">ML Kit</span><span class="tag">LangGraph</span><span class="tag">RAG</span><span class="tag">AI agents</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="open-source">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Open source</p>
-      <h2>Recent projects on GitHub</h2>
-      <p>Personal projects I build in the open, focused on on-device AI, AI agents and automotive.</p>
-    </div>
-    <div class="projects">
-      <article class="card">
-        <p class="project-client">On-device AI · Android library</p>
-        <h3>Gemma Router</h3>
-        <p>Picks the right on-device Gemma model and GPU or CPU backend for each phone from real benchmarks, and falls back to Gemini only when the phone can't answer (low memory, overheating, timeout). A privacy mode never uses the cloud.</p>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">LiteRT-LM</span><span class="tag">Gemma</span><span class="tag">Firebase AI Logic</span></div>
-        <a class="project-link" href="https://github.com/rangamramesh/On-Device" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
-      </article>
-      <article class="card">
-        <p class="project-client">Agentic AI · RAG</p>
-        <h3>LexAgent</h3>
-        <p>Self-correcting agentic RAG for EU AI Act, GDPR and DSA questions. Plans sub-questions, runs hybrid search, grades its own evidence, re-queries when evidence is thin and verifies every claim before answering with article-level citations.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Qdrant</span><span class="tag">BM25</span></div>
-        <a class="project-link" href="https://github.com/rangamramesh/LexAgent" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
-      </article>
-      <article class="card">
-        <p class="project-client">AI agents · Android</p>
-        <h3>Fahrtenbuch Voice</h3>
-        <p>A German vehicle logbook that exposes its features as Android AppFunctions, so an AI agent like Gemini can log trips by voice and export a tax-office CSV.</p>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">AppFunctions</span></div>
-        <a class="project-link" href="https://github.com/rangamramesh/auto-appfunctions" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
-      </article>
-      <article class="card">
-        <p class="project-client">Automotive · Computer vision</p>
-        <h3>Driver Fatigue Detection</h3>
-        <p>Real-time, offline drowsiness detection from the front camera: eye closure, yawning and head-drop alerts with visual, sound and haptic warnings.</p>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">ML Kit</span><span class="tag">CameraX</span><span class="tag">Compose</span></div>
-        <a class="project-link" href="https://github.com/rangamramesh/driver_fatigue" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
-      </article>
-      <article class="card">
-        <p class="project-client">Backend · Event-driven</p>
-        <h3>Vehicle Telemetry Platform</h3>
-        <p>Event-driven EV fleet backend of three microservices: validated ingestion API, idempotent Kafka processing with a dead-letter topic, and a PostgreSQL query API.</p>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">PostgreSQL</span></div>
-        <a class="project-link" href="https://github.com/rangamramesh/vehicle-telemetry-platform" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section alt" id="projects">
+<section class="section" id="projects">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Projects</p>
@@ -480,7 +481,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="section" id="recommendations">
+<section class="section alt" id="recommendations">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Recommendations</p>
@@ -508,17 +509,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="section alt" id="contact">
+<section class="section" id="contact">
   <div class="wrap contact">
     <div>
       <div class="section-head" style="margin-bottom:0">
         <p class="eyebrow">Contact</p>
-        <h2>Let's talk about your project</h2>
-        <p>Available for freelance and contract work in Android Automotive, Android platform and app development. I usually reply within 48 hours.</p>
+        <h2>Let's work together</h2>
+        <p>Open to full-time Senior or Lead Android roles, Android + AI roles, and freelance or contract projects in Android Automotive, Android platform and on-device AI. I usually reply within 48 hours.</p>
       </div>
       <dl class="terms">
-        <dt>Availability</dt><dd>Immediately, full-time</dd>
-        <dt>Location</dt><dd>Berlin · remote or on-site across Germany</dd>
+        <dt>Availability</dt><dd>Immediately · full-time or freelance</dd>
+        <dt>Location</dt><dd>Berlin · remote or on-site across Germany · permanent residence</dd>
         <dt>Languages</dt><dd>English (fluent), German (basic)</dd>
       </dl>
     </div>
@@ -548,7 +549,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <footer>
   <div class="wrap">
     <span>© 2026 Ramesh Rangam · Berlin, Germany</span>
-    <span>Senior Android &amp; Android Automotive Engineer</span>
+    <span>Senior Android Engineer · Android Automotive &amp; On-Device AI</span>
   </div>
 </footer>
 
